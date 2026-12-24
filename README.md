@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Ankit1312458/DSA_Learning-/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/Ankit1312458/DSA_Learning-/tree/master/0486-predict-the-winner) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Ankit1312458/DSA_Learning-/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Ankit1312458/DSA_Learning-/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -135,4 +136,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/Ankit1312458/DSA_Learning-/tree/master/0410-split-array-largest-sum) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Ankit1312458/DSA_Learning-/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Ankit1312458/DSA_Learning-/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
